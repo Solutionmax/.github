@@ -1,7 +1,7 @@
-<a href="https://solutionmax.net"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/title-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/title-light.webp" alt="SolutionMAX. Your infrastructure. Your control. Practical software, built to run on your terms. For hosts, agencies and small teams, on your own infrastructure. Based in Spain." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://pharos.solutionmax.net"><b>Pharos</b></a>
@@ -26,10 +26,10 @@ Monitor HTTP endpoints, TCP ports, DNS records and scheduled jobs through heartb
 
 Run it on compatible PHP hosting, including cPanel, DirectAdmin and Plesk, or deploy with Docker.
 
-<a href="https://github.com/Solutionmax/pharos"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/pharos-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/pharos-light.webp" alt="One incident on a Pharos status page: all checks pass, two checks fail and Pharos opens the incident and mails subscribers, the team adds an update, and after three healthy checks Pharos closes it." width="100%">
-</picture></a>
+</picture>
 
 [Explore Pharos](https://pharos.solutionmax.net) · [Documentation](https://pharos.solutionmax.net/docs/) · [Source code](https://github.com/Solutionmax/pharos)
 
@@ -41,10 +41,10 @@ Send files through a share link, collect uploads from clients and keep your work
 
 Run Amfora with Docker, use bundled storage or connect an S3 compatible provider, and make the interface your own with your logo and colours.
 
-<a href="https://github.com/Solutionmax/amfora"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/amfora-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/amfora-light.webp" alt="The Amfora dashboard: storage used, files, downloads and received files, the recent files and the active shares with a Copy link button each." width="100%">
-</picture></a>
+</picture>
 
 [Explore Amfora](https://amfora.solutionmax.net) · [Documentation](https://amfora.solutionmax.net/docs/) · [Source code](https://github.com/Solutionmax/amfora)
 
@@ -56,10 +56,10 @@ A browser for website migrations. Open any site on its new server before DNS cha
 
 For macOS, Linux and Windows.
 
-<a href="https://github.com/Solutionmax/dioptra"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/dioptra-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/dioptra-light.webp" alt="Dioptra comparing a bakery website on its new server, on the left, with the live site on the right, each with its IP address and server name." width="100%">
-</picture></a>
+</picture>
 
 [Download Dioptra](https://github.com/Solutionmax/dioptra/releases/latest) · [Source code](https://github.com/Solutionmax/dioptra)
 
@@ -69,10 +69,10 @@ For macOS, Linux and Windows.
 
 Capture an area, draw on it, record a call with both sides, and share a link from your own Amfora. No account and no cloud of ours.
 
-<a href="https://github.com/Solutionmax/capio"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/capio-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/capio-light.webp" alt="Capio's drawing tools above a selected area of an invoice, with a box, a number, an arrow, a note and a blurred client name." width="100%">
-</picture></a>
+</picture>
 
 [Download Capio](https://github.com/Solutionmax/capio/releases/latest) · [Source code](https://github.com/Solutionmax/capio)
 
@@ -84,10 +84,10 @@ Bring SSH access into one place with a browser terminal, session recording and a
 
 Hosted on your own infrastructure. Preparing for launch.
 
-<a href="https://portalis.sh"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/portalis-dark.webp">
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/portalis-light.webp" alt="The Portalis dashboard: servers, active sessions and users, quick connect, the live SSH sessions and pending access requests." width="100%">
-</picture></a>
+</picture>
 
 [Explore Portalis and register interest](https://portalis.sh)
 
