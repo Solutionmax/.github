@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://pharos.solutionmax.net"><b>Pharos</b></a>
+  <a href="https://pharosstatus.app"><b>Pharos</b></a>
   &nbsp;·&nbsp; <a href="https://amfora.solutionmax.net"><b>Amfora</b></a>
   &nbsp;·&nbsp; <a href="https://github.com/Solutionmax/dioptra"><b>Dioptra</b></a>
   &nbsp;·&nbsp; <a href="https://github.com/Solutionmax/capio"><b>Capio</b></a>
@@ -31,7 +31,7 @@ Run it on compatible PHP hosting, including cPanel, DirectAdmin and Plesk, or de
   <img src="https://raw.githubusercontent.com/Solutionmax/.github/main/profile/assets/pharos-light.webp" alt="One incident on a Pharos status page: all checks pass, two checks fail and Pharos opens the incident and mails subscribers, the team adds an update, and after three healthy checks Pharos closes it." width="100%">
 </picture>
 
-[Explore Pharos](https://pharos.solutionmax.net) · [Documentation](https://pharos.solutionmax.net/docs/) · [Source code](https://github.com/Solutionmax/pharos)
+[Explore Pharos](https://pharosstatus.app) · [Documentation](https://pharosstatus.app/docs/) · [Source code](https://github.com/Solutionmax/pharos)
 
 ## Amfora
 
